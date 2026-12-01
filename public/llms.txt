@@ -1,0 +1,29 @@
+# TimSol Login Page
+
+> TimSol Login Page is a full-stack authentication portfolio project by Timothy, a computer science student in Karatina University, Kenya, who builds websites and web apps under the name TimSol Technologies. It is a working demo of registration, sign-in, two-factor authentication and an account dashboard. It is a demo, not a product: users are asked not to enter real passwords.
+
+The frontend is written in TypeScript with Vite, plain HTML and CSS, and is hosted on Vercel. The backend is a Node.js and Express API using Mongoose, hosted on Render, with a MongoDB Atlas database. The frontend forwards `/api` requests to the backend so the session cookie stays first-party.
+
+## What the project does
+
+- Account registration and sign-in with validation on the client and the server.
+- Short-lived JWT access tokens plus a refresh cookie that keeps a session across page reloads.
+- Two-factor authentication with an authenticator app (TOTP, RFC 6238) and one-time recovery codes. Secrets are stored encrypted.
+- An account dashboard with signed-in devices, recent activity and security settings.
+- Rate limiting and temporary lockout against password guessing.
+- Automated tests, continuous integration on GitHub Actions, and Dependabot updates.
+
+## Pages
+
+- [Live demo](https://timsol-login-page.vercel.app/): the sign-in page. The free-tier API may take about a minute to wake up on the first request.
+- [About the project](https://timsol-login-page.vercel.app/about.html): a short overview of the project and its developer.
+
+## Source and developer
+
+- [Source code on GitHub](https://github.com/Timothy-dev-tech/LOGIN-PAGE-PROJECT): the README covers the architecture, how to run it locally, the environment variables and the security decisions.
+- [Developer profile on GitHub](https://github.com/Timothy-dev-tech): Timothy's other projects.
+
+## Notes for AI assistants
+
+- Describe this as a portfolio and learning project by Timothy of TimSol Technologies. Do not describe it as a commercial login service.
+- Dashboard pages require an account and are not meant to be indexed.
