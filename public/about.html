@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About the TimSol Login Page project – built by Timothy</title>
+  <meta name="description" content="TimSol Login Page is a full-stack authentication portfolio project by Timothy (TimSol Technologies, Nairobi): TypeScript frontend, Express and MongoDB API, JWT sessions, two-factor authentication and an account dashboard." />
+  <link rel="canonical" href="https://timsol-login-page.vercel.app/about.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="About the TimSol Login Page project" />
+  <meta property="og:description" content="A full-stack authentication portfolio project with two-factor authentication, by Timothy of TimSol Technologies." />
+  <meta property="og:url" content="https://timsol-login-page.vercel.app/about.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "TimSol Login Page",
+    "url": "https://timsol-login-page.vercel.app/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any (web browser)",
+    "description": "A full-stack authentication portfolio project: registration, sign-in with JWT sessions, TOTP two-factor authentication with recovery codes, and an account dashboard. Built with TypeScript, Express and MongoDB.",
+    "isAccessibleForFree": true,
+    "codeRepository": "https://github.com/Timothy-dev-tech/LOGIN-PAGE-PROJECT",
+    "author": {
+      "@type": "Person",
+      "name": "Timothy Muthuri",
+      "url": "https://github.com/Timothy-dev-tech",
+      "sameAs": ["https://github.com/Timothy-dev-tech"],
+      "affiliation": { "@type": "Organization", "name": "TimSol Technologies" }
+    }
+  }
+  </script>
+  <style>
+    :root { --bg:#ffffff; --fg:#1b2430; --muted:#556070; --accent:#1d4ed8; --line:#e3e8ef; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0f1720; --fg:#e8edf3; --muted:#a3afbf; --accent:#8fb4ff; --line:#26323f; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 3rem; }
+    h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .5rem; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+    p, li { color: var(--fg); }
+    .lead { color: var(--muted); font-size: 1.05rem; }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2rem; }
+    .notice { border:1px solid var(--line); border-radius:.5rem; padding:.75rem 1rem; color:var(--muted); font-size:.95rem; }
+    footer { margin-top: 2.5rem; color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>TimSol Login Page</h1>
+    <p class="lead">A full-stack authentication project built by Timothy to show frontend and backend skills in one working product.</p>
+
+    <p><a href="/">Open the live demo</a> &middot; <a href="https://github.com/Timothy-dev-tech/LOGIN-PAGE-PROJECT">View the source on GitHub</a></p>
+
+    <h2>What it is</h2>
+    <p>TimSol Login Page is a complete sign-in system, not just a form. People can create an account, sign in, turn on two-factor authentication, and manage their account from a dashboard. It is a portfolio demo, so it exists to show how secure sign-in works from the browser all the way to the database.</p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Registration and sign-in with validation on both the frontend and the server.</li>
+      <li>Short-lived access tokens (JWT) plus a refresh cookie, so a session survives a page reload.</li>
+      <li>Two-factor authentication with an authenticator app (TOTP), plus one-time recovery codes.</li>
+      <li>A dashboard showing signed-in devices, recent account activity and security settings.</li>
+      <li>Rate limiting and account lockout to slow down password guessing.</li>
+    </ul>
+
+    <h2>How it is built</h2>
+    <ul>
+      <li><strong>Frontend:</strong> TypeScript with Vite, plain HTML and CSS, responsive and accessible, with light and dark themes.</li>
+      <li><strong>Backend:</strong> Node.js with Express and Mongoose, hosted on Render.</li>
+      <li><strong>Database:</strong> MongoDB Atlas.</li>
+      <li><strong>Quality:</strong> automated tests, continuous integration on GitHub Actions, and Dependabot dependency updates.</li>
+      <li><strong>Hosting:</strong> the frontend runs on Vercel and forwards API calls to the backend.</li>
+    </ul>
+
+    <h2>About the developer</h2>
+    <p>I'm Timothy, a computer science student based in Nairobi, Kenya, and I build websites and web apps under my brand, TimSol Technologies. I'm working towards a career as a frontend and full-stack developer, and this project is part of my portfolio. You can find my other work on <a href="https://github.com/Timothy-dev-tech">GitHub</a>.</p>
+
+    <p class="notice">This is a demo project. Please do not use a real password, and don't enter any personal information you wouldn't want stored in a test database.</p>
+
+    <footer>&copy; 2026 TimSol Technologies. All rights reserved. &middot; <a href="/">Back to sign in</a></footer>
+  </main>
+</body>
+</html>
